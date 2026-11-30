@@ -44,9 +44,7 @@ while True:
         else:
             print(f"The book with {book_id} not exits.")
 
-    elif choice == "7":
-        break
-    print()
+
 
 
 
