@@ -47,7 +47,6 @@ while True:
     elif choice == "7":
         break
     print()
-print("ffff")
 
 
 
